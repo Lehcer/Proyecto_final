@@ -1,0 +1,7 @@
+{
+  "name": "proyecto-final-hibrido",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
