@@ -1,0 +1,78 @@
+.login-content {
+  --background: #faf9f6;
+  --color: #202a26;
+}
+
+.login-container {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 390px;
+  padding: 24px 8px;
+  background: transparent;
+  text-align: left;
+  color: #202a26;
+}
+
+.login-icon {
+  font-size: 52px;
+  color: #264c40;
+  margin-bottom: 22px;
+}
+
+.login-card h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1.3px;
+  margin: 0 0 12px;
+  color: #202a26;
+}
+
+.login-card p {
+  font-size: 15px;
+  color: #69766f;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.login-card ion-input {
+  --background: #ffffff;
+  --color: #202a26;
+  --border-color: #d6ddd7;
+  --border-radius: 10px;
+  --highlight-color-focused: #264c40;
+  margin-bottom: 20px;
+  text-align: left;
+  min-height: 58px;
+}
+
+.login-card ion-button {
+  --background: #264c40;
+  --background-activated: #19382e;
+  --color: #ffffff;
+  --border-radius: 10px;
+  --box-shadow: none;
+  min-height: 52px;
+  margin-top: 18px;
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.login-card ion-button[fill="outline"] {
+  --background: transparent;
+  --color: #264c40;
+  --border-color: #cbd5ce;
+}
+
+.login-card ion-text p {
+  color: #b91c1c;
+  font-size: 13px;
+  margin-top: 16px;
+}
